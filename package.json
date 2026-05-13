@@ -1,0 +1,14 @@
+{
+  "name": "ai-agent",
+  "version": "1.0.0",
+  "description": "Simple Node.js AI Agent using OpenAI + static JSON",
+  "main": "agent.js",
+  "type": "module",
+  "scripts": {
+    "start": "node agent.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^4.0.0"
+  }
+}

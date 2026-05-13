@@ -1,0 +1,46 @@
+{
+  "company": {
+    "name": "TechNova Pvt Ltd",
+    "founded": 2018,
+    "location": "Ahmedabad, Gujarat, India",
+    "employees": 120,
+    "industry": "Software Development"
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "NovaCRM",
+      "type": "SaaS",
+      "price": 2999,
+      "currency": "INR",
+      "features": ["Lead Management", "Email Automation", "Analytics Dashboard"]
+    },
+    {
+      "id": 2,
+      "name": "NovaShop",
+      "type": "E-commerce Platform",
+      "price": 4999,
+      "currency": "INR",
+      "features": ["Product Catalog", "Payment Gateway", "Order Tracking"]
+    },
+    {
+      "id": 3,
+      "name": "NovaHR",
+      "type": "HR Management",
+      "price": 1999,
+      "currency": "INR",
+      "features": ["Attendance Tracking", "Payroll", "Leave Management"]
+    }
+  ],
+  "team": [
+    { "name": "Raj Mehta",    "role": "CEO",              "experience": "12 years" },
+    { "name": "Priya Shah",   "role": "CTO",              "experience": "10 years" },
+    { "name": "Arjun Patel",  "role": "Lead Developer",   "experience": "7 years"  },
+    { "name": "Sneha Joshi",  "role": "Product Manager",  "experience": "5 years"  }
+  ],
+  "contact": {
+    "email": "hello@technova.in",
+    "phone": "+91-9876543210",
+    "website": "www.technova.in"
+  }
+}
